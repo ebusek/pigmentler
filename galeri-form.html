@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Görsel Vitrin &amp; Form — Pigmentlerin Gizli Tarihi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="brand-mark">PİGMENTLER</a>
+    <nav class="main-nav" aria-label="Ana Menü">
+      <a href="index.html">Giriş</a>
+      <a href="hikayeler.html">Renklerin Tarihi</a>
+      <a href="galeri-form.html" class="active">Görsel &amp; Form</a>
+    </nav>
+  </header>
+
+  <main class="page-wrapper">
+    <div class="page-intro">
+      <span class="badge">3. Sayfa • Görsel Vitrin ve Form</span>
+      <h2>Renk Kartları ve Ziyaretçi Formu</h2>
+      <p>Pigmentlerin görsel dünyasını incele, favori rengini seç ve form üzerinden not bırak.</p>
+    </div>
+
+    <section class="visual-showcase" aria-label="Pigment Görselleri">
+      <div class="showcase-card">
+        <img src="https://cdn11.bigcommerce.com/s-ucih5hx9/product_images/uploaded_images/lapis-big.png" alt="Lapis lazuli taşları">
+        <div class="showcase-info">
+          <span class="color-chip" style="background: #1d4ed8;"></span>
+          <div>
+            <h4>Lapis &amp; Saks Mavisi</h4>
+            <p>Bedehşan'dan uzanan derin mavi ton</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="showcase-card">
+        <img src="https://caterpillarsandwiches.wordpress.com/wp-content/uploads/2018/04/0b269551-d66a-4204-8f0c-7135a5b64c39.jpeg" alt="Mor boya kabukları">
+        <div class="showcase-info">
+          <span class="color-chip" style="background: #6b21a8;"></span>
+          <div>
+            <h4>Sur Moru</h4>
+            <p>İmparatorluk saraylarının nadir rengi</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="showcase-card">
+        <img src="https://static.vecteezy.com/system/resources/previews/057/290/053/large_2x/deep-crimson-fabric-with-soft-velvety-texture-and-dramatic-folds-creating-shadows-textile-design-with-rich-intense-color-gradients-free-photo.jpg" alt="Koyu kırmızı kumaş dokusu">
+        <div class="showcase-info">
+          <span class="color-chip" style="background: #b91c1c;"></span>
+          <div>
+            <h4>Türk Kırmızısı</h4>
+            <p>Pamukta kalıcı parlak kızıl</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="showcase-card">
+        <img src="http://langridgecolours.com/wp-content/uploads/2025/12/Emerald-Web-square.jpg" alt="Zümrüt yeşili pigment kutusu">
+        <div class="showcase-info">
+          <span class="color-chip" style="background: #047857;"></span>
+          <div>
+            <h4>Zümrüt Yeşili</h4>
+            <p>Parlak yeşil ve gizli riskler</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="form-section" aria-labelledby="formHeading">
+      <div class="form-box">
+        <h3 id="formHeading">Favori Pigmentini Seç ve Not Bırak</h3>
+        <p class="form-desc">Ödev sunumu veya ziyaretçi defteri için adını, en ilgini çeken rengi ve kısa yorumunu yaz.</p>
+
+        <form id="pigmentForm" class="pigment-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="visitorName">Adın Soyadın</label>
+              <input type="text" id="visitorName" name="visitorName" placeholder="Örn: Elif Buse Korkut" required>
+            </div>
+
+            <div class="form-group">
+              <label for="favoriteColor">Favori Pigment</label>
+              <select id="favoriteColor" name="favoriteColor" required>
+                <option value="">Bir renk seç...</option>
+                <option value="Lapis ve Saks Mavisi">Lapis ve Saks Mavisi</option>
+                <option value="Sur Moru">Sur Moru</option>
+                <option value="Türk Kırmızısı">Türk Kırmızısı</option>
+                <option value="Zehirli Zümrüt Yeşili">Zehirli Zümrüt Yeşili</option>
+                <option value="Mumya Kahvesi">Mumya Kahvesi</option>
+                <option value="Hint Sarısı">Hint Sarısı</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="visitorNote">Kısa Yorumun veya Notun</label>
+            <textarea id="visitorNote" name="visitorNote" rows="4" placeholder="Bu rengin hangi detayı ilgini çekti?" required></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn-primary">Formu Gönder</button>
+            <button type="reset" class="btn-secondary">Temizle</button>
+          </div>
+        </form>
+
+        <div id="formFeedback" class="form-feedback" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <div class="bottom-nav">
+      <a href="hikayeler.html" class="btn-secondary">İkinci Sayfaya Dön</a>
+      <a href="index.html" class="btn-primary">Başa Dön</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Renk Tarihi Çalışması — 3 Sayfalık Web Projesi</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
